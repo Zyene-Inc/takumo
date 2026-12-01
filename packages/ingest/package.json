@@ -25,9 +25,9 @@
   },
   "devDependencies": {
     "@repo/typescript-config": "workspace:*",
-    "@types/node": "25.3.5",
+    "@types/node": "25.9.12",
     "typescript": "^5.9.3",
-    "vitest": "^5.0.5",
+    "vitest": "^5.1.2",
     "@prisma/adapter-pg": "7.10.1"
   }
 }

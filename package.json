@@ -23,13 +23,13 @@
     "check:size": "node scripts/check-file-size.mjs"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.4.6",
+    "@biomejs/biome": "2.6.9",
     "@repo/typescript-config": "workspace:*",
-    "@types/node": "^25.3.5",
-    "turbo": "^2.8.14",
+    "@types/node": "^25.9.12",
+    "turbo": "^2.11.13",
     "typescript": "^5.9.3",
     "ultracite": "7.2.5",
-    "vitest": "^5.0.5"
+    "vitest": "^5.1.2"
   },
   "engines": {
     "node": ">=20"
