@@ -14,11 +14,11 @@
     "start": "node dist/index.js"
   },
   "dependencies": {
-    "mailauth": "^8.0.4",
-    "smtp-server": "^3.21.3"
+    "mailauth": "^8.1.0",
+    "smtp-server": "^3.21.7"
   },
   "devDependencies": {
-    "@types/node": "^22.20.5",
+    "@types/node": "^22.20.7",
     "@types/nodemailer": "^8.0.2",
     "nodemailer": "^10.3.1",
     "typescript": "^5.9.3"
