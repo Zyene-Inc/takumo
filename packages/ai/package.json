@@ -12,15 +12,15 @@
     "typecheck": "tsc --noEmit --emitDeclarationOnly false"
   },
   "dependencies": {
-    "@ai-sdk/anthropic": "^4.0.96",
-    "@ai-sdk/google-vertex": "^5.0.131",
-    "@ai-sdk/openai": "^4.0.108",
+    "@ai-sdk/anthropic": "^4.0.111",
+    "@ai-sdk/google-vertex": "^5.0.149",
+    "@ai-sdk/openai": "^4.0.125",
     "@t3-oss/env-nextjs": "^0.13.10",
-    "ai": "^7.0.162",
+    "ai": "^7.0.184",
     "zod": "^4.3.6"
   },
   "devDependencies": {
     "@repo/typescript-config": "workspace:*",
-    "@types/node": "25.3.5"
+    "@types/node": "25.9.12"
   }
 }

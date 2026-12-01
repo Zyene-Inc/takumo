@@ -13,18 +13,18 @@
   },
   "dependencies": {
     "@t3-oss/env-nextjs": "^0.13.10",
-    "@workos-inc/authkit-nextjs": "^4.6.2",
-    "@workos-inc/node": "^12.0.0",
-    "react": "19.2.4",
+    "@workos-inc/authkit-nextjs": "^4.6.3",
+    "@workos-inc/node": "^12.4.0",
+    "react": "19.3.1",
     "server-only": "^0.0.1",
     "zod": "^4.3.6"
   },
   "devDependencies": {
     "@repo/typescript-config": "workspace:*",
-    "@types/node": "25.3.5",
-    "@types/react": "19.2.14",
-    "@types/react-dom": "19.2.3",
-    "next": "16.4.3",
+    "@types/node": "25.9.12",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "next": "16.4.6",
     "typescript": "^5.9.3"
   }
 }
